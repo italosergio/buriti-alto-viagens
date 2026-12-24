@@ -24,9 +24,9 @@ export default function App() {
   }, []);
   return (<>
 <header>
-  <a className="logo" href="#inicio"><img src="/images/favicon.png" alt="Símbolo Buriti Alto" /><span style="letter-spacing:0;text-transform:none"><b>Buriti Alto</b><span>Viagens · Barreirinhas</span></span></a>
+  <a className="logo" href="#inicio"><img src="/images/favicon.png" alt="Símbolo Buriti Alto" /><span style={{letterSpacing:0,textTransform:'none'}}><b>Buriti Alto</b><span>Viagens · Barreirinhas</span></span></a>
   <nav><a href="#roteiros">Roteiros</a><a href="#monte">Monte sua rota</a><a href="#galeria">Galeria</a><a href="#faq">Dúvidas</a></nav>
-  <a className="btn claro" style="padding:11px 18px" href="https://wa.me/5598970012213?text=Ol%C3%A1!%20Quero%20conhecer%20os%20roteiros%20da%20Buriti%20Alto%20Viagens." target="_blank" rel="noopener">WhatsApp</a>
+  <a className="btn claro" style={{padding:'11px 18px'}} href="https://wa.me/5598970012213?text=Ol%C3%A1!%20Quero%20conhecer%20os%20roteiros%20da%20Buriti%20Alto%20Viagens." target="_blank" rel="noopener">WhatsApp</a>
 </header>
 
 <section className="hero" id="inicio">
@@ -56,7 +56,7 @@ export default function App() {
       <li><b>Parada 06</b> — monte sua rota e simule o valor</li>
       <li><b>Paradas 07–09</b> — diferenciais, galeria e dúvidas</li>
     </ul>
-    <p className="mono" style="font-size:.8rem;margin:14px 0 0">Valores fictícios de demonstração, por pessoa. Confirme datas e disponibilidade no WhatsApp.</p>
+    <p className="mono" style={{fontSize:'.8rem',margin:'14px 0 0'}}>Valores fictícios de demonstração, por pessoa. Confirme datas e disponibilidade no WhatsApp.</p>
   </div>
 
   <section className="parada">
@@ -151,10 +151,10 @@ export default function App() {
     <p>Marque as paradas, escolha a data e quantas pessoas vão. A gente calcula uma estimativa na hora e você envia tudo pronto pelo WhatsApp.</p>
     <div className="sim">
       <h3>Simulador de roteiro</h3>
-      <p style="margin:0;opacity:.9">Estimativa por pessoa, sem hospedagem. O valor final é confirmado na conversa.</p>
+      <p style={{margin:0,opacity:.9}}>Estimativa por pessoa, sem hospedagem. O valor final é confirmado na conversa.</p>
       <div className="opcoes" id="opcoes">
-        <label className="opcao"><input type="checkbox" value="189" data-nome="Lagoa Bonita & Lagoa Azul" checked /><span><b>01 · Lagoa Bonita &amp; Azul</b><small>R$ 189 · meio dia</small></span></label>
-        <label className="opcao"><input type="checkbox" value="165" data-nome="Rio Preguiças até Caburé" checked /><span><b>02 · Rio Preguiças</b><small>R$ 165 · dia inteiro</small></span></label>
+        <label className="opcao"><input type="checkbox" value="189" data-nome="Lagoa Bonita & Lagoa Azul" defaultChecked /><span><b>01 · Lagoa Bonita &amp; Azul</b><small>R$ 189 · meio dia</small></span></label>
+        <label className="opcao"><input type="checkbox" value="165" data-nome="Rio Preguiças até Caburé" defaultChecked /><span><b>02 · Rio Preguiças</b><small>R$ 165 · dia inteiro</small></span></label>
         <label className="opcao"><input type="checkbox" value="240" data-nome="Atins" /><span><b>03 · Atins</b><small>R$ 240 · dia inteiro</small></span></label>
         <label className="opcao"><input type="checkbox" value="320" data-nome="Santo Amaro" /><span><b>04 · Santo Amaro</b><small>R$ 320 · dia inteiro</small></span></label>
         <label className="opcao"><input type="checkbox" value="95" data-nome="Flutuação no Rio Formiga" /><span><b>Extra · Rio Formiga</b><small>R$ 95 · flutuação em boia</small></span></label>
@@ -162,7 +162,7 @@ export default function App() {
       </div>
       <div className="sim-linha">
         <label>Data de início<input type="date" id="data" /></label>
-        <label>Pessoas<select id="pessoas"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+        <label>Pessoas<select id="pessoas" defaultValue="2"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
         <div className="total"><span id="total">R$ 708</span><small id="resumo">estimativa para 2 pessoas</small></div>
         <a className="btn dourado" id="enviar" href="#" target="_blank" rel="noopener">Enviar rota no WhatsApp →</a>
       </div>
@@ -208,16 +208,16 @@ export default function App() {
 <section className="final">
   <img src="/images/por-do-sol-rio.webp" alt="Pôr do sol sobre o Rio Preguiças" />
   <div className="final-in">
-    <div className="tag mono" style="color:#ffd98a;letter-spacing:.14em">FIM DA ROTA · OU O COMEÇO DELA</div>
+    <div className="tag mono" style={{color:'#ffd98a',letterSpacing:'.14em'}}>FIM DA ROTA · OU O COMEÇO DELA</div>
     <h2>Sua próxima parada é Barreirinhas.</h2>
     <p>Chame no WhatsApp, diga suas datas e quantas pessoas vão. A gente desenha o trajeto e você só segue a linha do mapa.</p>
-    <p style="margin-top:26px"><a className="btn dourado" href="https://wa.me/5598970012213?text=Ol%C3%A1!%20Quero%20desenhar%20minha%20rota%20pelos%20Len%C3%A7%C3%B3is%20com%20a%20Buriti%20Alto%20Viagens." target="_blank" rel="noopener">Falar no WhatsApp · (98) 97001-2213</a></p>
+    <p style={{marginTop:26}}><a className="btn dourado" href="https://wa.me/5598970012213?text=Ol%C3%A1!%20Quero%20desenhar%20minha%20rota%20pelos%20Len%C3%A7%C3%B3is%20com%20a%20Buriti%20Alto%20Viagens." target="_blank" rel="noopener">Falar no WhatsApp · (98) 97001-2213</a></p>
   </div>
 </section>
 
 <footer>
-  <div><b style="font-family:Fraunces,serif;font-size:1.2rem">Buriti Alto Viagens</b><br />Agência fictícia de demonstração · Barreirinhas/MA<br />WhatsApp (98) 97001-2213</div>
-  <div className="mono" style="font-size:.8rem">2°45′S 42°49′W<br />ROTA: BARREIRINHAS → LENÇÓIS → ATINS</div>
+  <div><b style={{fontFamily:'Fraunces,serif',fontSize:'1.2rem'}}>Buriti Alto Viagens</b><br />Agência fictícia de demonstração · Barreirinhas/MA<br />WhatsApp (98) 97001-2213</div>
+  <div className="mono" style={{fontSize:'.8rem'}}>2°45′S 42°49′W<br />ROTA: BARREIRINHAS → LENÇÓIS → ATINS</div>
 </footer>
 
 <a className="wa" href="https://wa.me/5598970012213?text=Ol%C3%A1!%20Quero%20conhecer%20os%20roteiros%20da%20Buriti%20Alto%20Viagens." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
